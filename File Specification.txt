@@ -1,0 +1,33 @@
+Copula文件夹：存放copula方法相关的结果。
+RealData_d=3.R和RealData_d=10.R分别是主要采用copula计算的R程序。
+U3_GAN_chartline.R和U10_GAN_chartline.R计算GAN所生成样本的标准差的值，计算时需要写入GAN生成的样本，GAN生成的样本来自文件夹GAN_generated_sample。
+
+
+GAN文件夹：存放GAN方法相关的结果。
+其中U3_GAN和U10_GAN子文件夹分别对应d=3和d=10的情形。
+以U3_GAN为例，U3_training为通过训练数据训练GAN的程序；U3_results为通过训练好的GAN生成样本计算统计量函数，计算结果保存至boxplot_data文件夹和linechart_data文件夹；U3_save_sample为随机生成并保存GAN生成样本的程序，所生成的样本保存至GAN_generated_sample，目的是用于计算标准差并绘制折线图；U3_pictures写入计算得到的统计量和标准差的值，绘制箱线图和折线图。
+
+
+GAN_generated_sample文件夹：存放通过GAN随机生成的样本，用于后续计算标准差并绘制折线图。
+其中U3和U10子文件夹分别对应d=3和d=10的情形。子文件夹中，文件命名格式为'size_XX_rep_YY'，XX为所生成样本的样本量大小，YY为该样本对应的重复的次序。
+
+
+GAN_param文件夹：存放训练好的GAN模型参数。
+其中U3_param和U10_param分别对应d=3和d=10的情形。子文件夹中，文件命名格式为'net_XX'，XX为对应epoch为XX时的模型参数。
+
+
+linechart_data文件夹：存放绘制折线图的样本。
+其中U3和U10子文件夹分别对应d=3和d=10的情形。例如，命名为'clayCop_es_sd'的文件对应Clayton Copula方法下expected shortfall函数的标准差，命名为'GAN_VaR_sd'的文件对应GAN方法下value at risk函数的标准差。
+
+
+boxplot_data文件夹：存放绘制箱线图的样本。
+其中boxplot_data_Copula子文件夹存放Copula的计算结果，boxplot_data_GAN子文件夹存放GAN的计算结果。
+在boxplot_data_Copula子文件夹中，例如，命名为'group_3_clayton_CvM'的文件对应d=3情形下Clayton Copula方法的统计量的值，命名为'group_10_t_CvM'的文件对应d=10情形下t Copula方法的统计量的值。
+在boxplot_data_GAN子文件夹中，例如,命名为'U3_GAN'的文件对应d=3情形下GAN方法的统计量的值。
+
+
+GMMN文件夹：存放GMMN方法相关的结果
+
+
+结果图文件夹：存放绘图结果
+
